@@ -205,7 +205,7 @@ let
 
       hpax =
         let
-          version = "1.1.0";
+          version = "1.1.1";
           drv = buildMix {
             inherit version;
             name = "hpax";
@@ -213,7 +213,7 @@ let
             src = fetchHex {
               inherit version;
               pkg = "hpax";
-              sha256 = "0b8d0f05832f55571d65ac720f79bf8994138ffbb133209dc4685eae0ad456a8";
+              sha256 = "0eef23a72942a8959cd77f61ba681cf1f0a5c55082414d501a89cda411a86c78";
             };
           };
         in
@@ -221,7 +221,7 @@ let
 
       mint =
         let
-          version = "1.11.0";
+          version = "1.12.1";
           drv = buildMix {
             inherit version;
             name = "mint";
@@ -229,7 +229,7 @@ let
             src = fetchHex {
               inherit version;
               pkg = "mint";
-              sha256 = "c6279ba2d6aa3a383a1d4cfbe7b59f42e6efd400f58d8e2acfeac48a438693ab";
+              sha256 = "8b988da21b966e2fc7dc7b0086909e23c571c499bf6225b5a6729e84e8e7f00c";
             };
 
             beamDeps = [
